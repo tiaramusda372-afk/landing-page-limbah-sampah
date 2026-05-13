@@ -1,0 +1,174 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #7cdf8f;
+    color:white;
+    position: fixed;
+    width: 100%;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+/* HERO */
+.hero {
+    background-image: url(fttongsampah.jpg);
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-text {
+    color: white;
+    text-align: center;
+    background: rgba(0,0,0,0.4);
+    padding: 20px 40px;
+    border-radius: 8px;
+}
+
+/* SECTION STYLE */
+section {
+    padding: 50px 10%;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* KENAPA */
+.kenapa-container {
+    display: flex;
+    gap: 20px;
+    background-color:#7cdf8f;
+    font-size: 20px;
+}
+
+.kenapa-container img {
+    width: 40%;
+    border-radius: 8px;
+}
+
+/* CARD */
+.card-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+    background:#7cdf8f;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px 8px 0 0;
+}
+
+.card h3 {
+    padding: 10px;
+}
+
+.card p {
+    padding: 0 10px;
+}
+
+.btn {
+    display: block;
+    background: #7cdf8f;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin: 15px auto 0;
+    width: 80%;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* KONTAK */
+.kontak-container {
+    display: flex;
+    gap: 40px;
+}
+
+.form input,
+.form textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.form button {
+    width: 100%;
+    padding: 10px;
+}
+
+/* TIM */
+.team-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.team-card {
+    text-align: center;
+}
+
+.team-card img {
+    width: 150px;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: #7cdf8f;
+    color: white;
+    padding: 40px 10%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.footer-container a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+}

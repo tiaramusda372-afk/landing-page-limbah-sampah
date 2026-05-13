@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Materi Matematika Tiara</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f2f2f2;
+        }
+        .container {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+        .left {
+            width: 40%;
+        }
+        .left img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .right {
+            width: 60%;
+            background:#7cdf8f;
+            padding: 20px;
+            border-radius: 8px;
+            line-height: 1.6;
+        }
+        h2 {
+            margin-top: 0;
+        }
+        .box {
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #7cdf8f;
+        }
+    </style>
+    <style>
+        /* Header */
+header {
+    background-color: #2c2c2c;
+    padding: 20px 50px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+.logo-icon::before {
+    content: '';
+    width: 25px;
+    height: 25px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.3;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: rgb(215, 181, 157);
+}
+
+    </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">ReLight</div>
+            <ul class="nav-links">
+                <li><a href="index.html#beranda">Beranda</a></li>
+                <li><a href="index.html#kolaborasi">Kolaborasi</a></li>
+                <li><a href="index.html#karya">Karya</a></li>
+                <li><a href="index.html#tim">Tim</a></li>
+                <li><a href="index.html#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<div class="container">
+
+    <!-- BAGIAN POSTER KIRI -->
+    <div class="left">
+        <img src="postertiara.jpg" alt="Poster Produk">
+    </div>
+
+    <!-- BAGIAN TEKS KANAN -->
+    <div class="right">
+        <h2>Model Matematika Tiara</h2>
+
+        <div class="box">
+            <p><b>Misal:</b><br>
+            X = Harga 1 Ecoprint mug <br>
+            Y = Harga 1 Tas laptop kain perca <br>
+            Z = Harga 1 Jam Dinding dari kertas</p>
+        </div>
+
+        <div class="box">
+            <p><b>Penyelesaian:</b><br>
+            x + y + z = 95.000 <br>
+            2x + 2y + z = 150.000 <br>
+            3x + y + 3z = 165.000 <br><br>
+            Eliminasi (pers. 1 dan 2): <br>
+            x + y + z = 225.000 <br>
+            x + y + z = 120.000 <br>
+            ———————————————————<br>
+            x + y + z = 105.000<br> 
+            </p>
+        </div>
+
+        <div class="box">
+            <p><b>Eliminasi pers. 2 dan 3:</b><br>
+            3x + y + 3z = 310.000 <br>
+            x + 2y + z = 120.000 <br>
+            ———————————————————<br>
+            2x – y + 2z = 190.000<br> 
+            </p>
+        </div>
+        
+        <div class="box">
+            <p><b>Substituisi z = 40.000 ke pers.4:</b><br>
+            2y + 3z = -180.000 <br>
+             2y + 3(40.000)= 180.000 <br>
+             2y + 120.000 = -180.000<br>
+             2y = -180.000+ 120.000<br>
+             y = -60.000 : 2<br>
+             y = 30.000 <br> 
+            </p>
+        </div>
+
+        <div class="box">
+            <p><b>Substituisi z = 40.000, y = 30.000 ke pers.1:</b><br>
+            x + y + z = 95.000 <br>
+            x + 30.000 + 40.000 = 95.000<br>
+            x + 70.000 = 95.000<br>
+            x = 95.000 - 70.000<br>
+            x = 25.000<br>
+            </p>
+        </div>
+
+        <div class="box">
+            <p><b>Hasil Akhir:</b><br>
+            X = 25.000 <br>
+            Y = 30.000 <br>
+            Z = 40.000<br> 
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Matematika Nova</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f2f2f2;
+        }
+        .container {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+        .left {
+            width: 40%;
+        }
+        .left img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .right {
+            width: 60%;
+            background: rgb(64, 132, 210);
+            padding: 20px;
+            border-radius: 8px;
+            line-height: 1.6;
+        }
+        h2 {
+            margin-top: 0;
+        }
+        .box {
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #6731e4;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- BAGIAN POSTER KIRI -->
+    <div class="left">
+        <img src="posternopa.jpg" alt="Poster Produk">
+    </div>
+
+    <!-- BAGIAN TEKS KANAN -->
+    <div class="right">
+        <h2>Model Matematika Nova</h2>
+
+        <div class="box">
+            <p><b>Misal:</b><br>
+            X = Harga 1 Ecoprint<br>
+            Y = Harga 1 Lampu hias<br>
+            Z = Harga 1 Jam kertas</p>
+        </div>
+
+        <div class="box">
+            <p><b>Penyelesaian:</b><br>
+            3x + y + z = 155.000<br>
+            2x + y + 2z = 170.000/,<br>
+            2x + 3y + 2z = 250.000<br><br>
+            </p>
+        </div>
+       
+<div class="box">
+<p><b>Eliminasi y dari Persamaan (1) dan (2)</b><br> 
+2x + y + 2z = 170.000<br> 
+3x + y +  z = 155.000<br> 
+----------------------------------- -<br> 
+  -x + z = 15.000  ...(4)<br> <br> 
+</p>
+  </div>
+<div class="box">
+<p><b>Eliminasi y dari Persamaan (2) dan (3)</b><br> 
+Untuk mengeliminasi y, kita perlu menyamakan koefisiennya. Kalikan persamaan (2) dengan 3.<br> 
+3 x (2x + y + 2z = 170.000) → 6x + 3y + 6z = 510.000<br> <br> 
+</p>
+</div> 
+<div class="box">
+<p><b>Sekarang, kurangkan persamaan (3) dari hasil di atas.</b><br> 
+  6x + 3y + 6z = 510.000<br> 
+  2x + 3y + 2z = 250.000<br> 
+----------------------- -<br> 
+  4x + 4z = 260.000<br> 
+</p>
+ </div>
+<div class="box">
+<p><b>Sederhanakan persamaan ini dengan membaginya dengan 4.</b><br> 
+x + z = 65.000 ...(5)<br> 
+</p>
+</div>
+<div class="box">
+<p><b>Eliminasi x dari Persamaan (4) dan (5)</b><br> 
+-x + z = 15.000<br> 
+   x + z = 65.000<br> 
+--------------------------- +<br> 
+       2z = 80.000<br> 
+Maka, nilai z adalah:<br> 
+z = 80.000/2<br> 
+z = 40.000<br> 
+</p>
+</div>
+<div class="box">
+<p><b>Substitusi nilai z ke Persamaan (5)</b><br> 
+x+z = 65.000x + 40.000 = 65.000x = 65.000 - 40.000<br> 
+x = 25.000<br> 
+</p>
+</div>
+
+<div class="box">
+<p><b>Substitusi nilai x dan z ke Persamaan (1)</b><br> 
+3x+y+z=155.000 3(25.000)+y+40.000=155.000 75.000+y+40.000=155.000 115.000+y=155.000 y=155.000−115.000 y=40.000<br> 
+</p>
+</div>
+        <div class="box">
+            <p><b>Hasil Akhir:</b><br>
+            X = 25.000 <br>
+            Y = 40.000 <br>
+            Z =  40.000 <br> 
+            </p>
+        </div>
+
+    </div>
+
+</div>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NaturaCraft</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f2f2f2;
+        }
+        .container {
+            display: flex;
+            padding: 20px;
+            gap: 20px;
+        }
+        .left {
+            width: 40%;
+        }
+        .left img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .right {
+            width: 60%;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            line-height: 1.6;
+        }
+        h2 {
+            margin-top: 0;
+        }
+        .box {
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- BAGIAN POSTER KIRI -->
+    <div class="left">
+        <img src="posteranggas.jpg" alt="Poster Produk">
+    </div>
+
+    <!-- BAGIAN TEKS KANAN -->
+    <div class="right">
+        <h2>Model Matematika Angga</h2>
+
+        <div class="box">
+            <p><b>Misal:</b><br>
+            X = Harga 1 Tas Tote Bag <br>
+            Y = Harga 1 Gantungan Sendok <br>
+            Z = Harga 1 Tumbler Mug<br>
+        </p>
+        </div>
+
+        <div class="box">
+            <p><b>x + y + z = 95.000</b><br>
+            2x + 2y + z = 150.000<br>
+            x + 2y + 2z = 165.000<br>
+            </p>
+            </div>
+        <div class="box">
+            <p><b>Kalikan Persamaan (1) dengan 2:</b><br>
+            2(x + y + z) =<br>
+            2(95.000) → 2x + 2y + 2z = 190.000<br>
+            </p>
+            </div>
+        <div class="box">
+            <p><b>kurangkan hasil tersebut dengan Persamaan (2):</b><br>
+            2x + 2y + 2z = 190.000<br>
+            2x + 2y +  z =  150.000<br>
+            ------------------------------------- -<br>
+                     x = 40.000<br>
+            </p>
+                     </div>
+        <div class="box">
+           <p><b> Gunakan lagi Persamaan (1) yang sudah dikalikan 2 tadi:</b><br>
+            2x + 2y + 2z = 190.000<br>
+           </p>
+            </div>
+        <div class="box">
+           <p><b> Kurangkan dengan Persamaan (3):</b><br>
+            2x + 2y + 2z = 190.000<br>
+            x + 2y + 2z = 165.<br>
+            ------------------------------------- -<br>
+             x = 25.000<br>
+           </p>
+             </div>
+        <div class="box">
+            <P><b>Metode subtitusi</b><br>
+
+            Masukkan nilai<br>
+             x = 25.000 dan z = 40.000:<br>
+            25.000 + y + 40.000 = 95.000<br>
+
+            Gabungkan angka-angkanya :<br>
+            y + 65.000 = 95.000<br>
+
+            Pindahkan ruas:<br>
+            y = 95.000 - 65.000<br>
+            y = 30.000<br>
+            </P>
+        </div>
+        <div class="box">
+            <p><b>Hasil Akhir:</b><br>
+            X = 25.000 <br>
+            Y = 30.000<br>
+            Z = 40.000<br> 
+            </p>
+        </div>
+
+    </div>
+
+</div>
+ 
+
+<!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-left">
+                <h3>ReLight</h3>
+                <p>Mengubah limbah menjadi karya yang bermanfaat.</p>
+            </div>
+
+            <div class="footer-middle">
+                <h4>Menu</h4>
+                <p><a href="#home">Beranda</a></p>
+                <p><a href="#karya">Karya</a></p>
+                <p><a href="#tim">Tim</a></p>
+            </div>
+
+            <div class="footer-right">
+                <h4>Kontak</h4>
+                <p>Email: relight@projek.com</p>
+                <p>Instagram: @relight.id</p>
+            </div>
+        </div>
+
+        <p class="footer-bottom">© 2025 ReLight. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+</body>
+</html>
